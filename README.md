@@ -102,3 +102,7 @@ deactivation, submission review, and mobile layouts.
   third-party player completion telemetry.
 - Supabase email delivery, project creation, production migration execution,
   and Netlify deployment require the project owner's accounts and credentials.
+
+## Verify changes locally
+
+Run `npm run check` to lint the browser JavaScript and `npm run build` to compile the deployable site. Run `npm run preview` to inspect the build locally.
